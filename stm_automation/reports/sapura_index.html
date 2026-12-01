@@ -1,0 +1,71 @@
+
+<html>
+<head>
+<title>STM Automation Report</title>
+<style>
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+.pass {
+    color: green;
+    font-weight: bold;
+}
+.fail {
+    color: red;
+    font-weight: bold;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+th {
+    background-color: #f2f2f2;
+}
+</style>
+</head>
+
+<body>
+
+<h1>STM Automation Report - sapura</h1>
+<h2>Environment: sapura</h2>
+
+<h2>Execution Summary</h2>
+
+<ul>
+<li>Total: 1</li>
+<li class="pass">PASS: 1</li>
+<li class="fail">FAIL: 0</li>
+</ul>
+
+<h2>Test Results</h2>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>timestamp</th>
+      <th>test_type</th>
+      <th>case_id</th>
+      <th>status</th>
+      <th>duration_s</th>
+      <th>response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-12-01 10:35:13</td>
+      <td>GROUP_CALL</td>
+      <td>CALL001</td>
+      <td>PASS</td>
+      <td>13.49</td>
+      <td>{'test_type': 'CALL_PTT_WAV', 'call_end': {'call_id': 1, 'state': 'released'}, 'ptt_event': {'event': 'call.ptt', 'time': '2026-12-01T02:35:00Z', 'data': {'call_id': 1, 'granted': True, 'state': 'granted', 'party': 3204830}}}</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>

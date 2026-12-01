@@ -1,0 +1,15 @@
+timestamp,test_type,case_id,status,duration_s,response
+2026-12-01 10:25:41,SDS,SDS001,PASS,0.02,"{'ref': 1, 'status': 'accepted', 'code': 0}"
+2026-12-01 10:25:41,SDS,SDS002,PASS,0.02,"{'ref': 2, 'status': 'accepted', 'code': 0}"
+2026-12-01 10:25:41,SDS,SDS003,PASS,0.02,"{'ref': 3, 'status': 'accepted', 'code': 0}"
+2026-12-01 10:25:45,STATUS,SDS001,PASS,0.02,"{'ref': 1, 'status': 'accepted', 'code': 0}"
+2026-12-01 10:25:45,STATUS,SDS002,PASS,0.02,"{'ref': 2, 'status': 'accepted', 'code': 0}"
+2026-12-01 10:25:45,STATUS,SDS003,PASS,0.02,"{'ref': 3, 'status': 'accepted', 'code': 0}"
+2026-12-01 10:25:49,LOCATION,LOC001,PASS,0.0,"{'lat': 3.139003, 'lon': 101.686855, 'status': 'sent'}"
+2026-12-01 10:25:49,LOCATION,LOC002,PASS,0.0,"{'lat': 3.139003, 'lon': 101.686855, 'ref': 1, 'status': 'sent', 'called': 3204216, 'party': 'mobile'}"
+2026-12-01 10:25:49,LOCATION,LOC003,PASS,0.0,"{'lat': 3.139003, 'lon': 101.686855, 'ref': 2, 'status': 'sent', 'called': 3204914, 'party': 'group'}"
+2026-12-01 10:25:59,GROUP_CALL,CALL001,PASS,5.38,"{'test_type': 'CALL', 'call_end': {'call_id': 1, 'state': 'released'}}"
+2026-12-01 10:26:11,GROUP_CALL,CALL002,PASS,7.6,"{'test_type': 'CALL_PTT', 'call_end': {'call_id': 2, 'state': 'released'}, 'ptt_event': {'event': 'call.ptt', 'time': '2026-12-01T02:26:04Z', 'data': {'call_id': 2, 'granted': True, 'state': 'granted', 'party': 3204830}}}"
+2026-12-01 10:26:29,GROUP_CALL,CALL003,PASS,12.96,"{'test_type': 'CALL_PTT_TONE', 'call_end': {'call_id': 3, 'state': 'released'}, 'ptt_event': {'event': 'call.ptt', 'time': '2026-12-01T02:26:17Z', 'data': {'call_id': 3, 'granted': True, 'state': 'granted', 'party': 3204830}}}"
+2026-12-01 10:26:48,GROUP_CALL,CALL004,PASS,13.67,"{'test_type': 'CALL_PTT_WAV', 'call_end': {'call_id': 4, 'state': 'released'}, 'ptt_event': {'event': 'call.ptt', 'time': '2026-12-01T02:26:35Z', 'data': {'call_id': 4, 'granted': True, 'state': 'granted', 'party': 3204830}}}"
+2026-12-01 10:27:10,MOBILE_CALL,MOB001,PASS,16.72,Caller and Receiver completed successfully

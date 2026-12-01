@@ -1,0 +1,21 @@
+{
+    "host": "10.169.2.150",
+    "port": 5055,
+
+    "caller": {
+        "user": "3204332",
+        "password": "123456"
+    },
+
+    "receiver": {
+        "user": "3204210",
+        "password": "123456"
+    },
+
+    "targets": {
+        "sds": 3204216,
+        "status": 3204216,
+        "mobile_call": 3204210,
+        "group_call": 3204914
+    }
+}

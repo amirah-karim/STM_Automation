@@ -1,0 +1,2 @@
+timestamp,test_type,case_id,status,duration_s,response
+2026-12-01 10:35:13,GROUP_CALL,CALL001,PASS,13.49,"{'test_type': 'CALL_PTT_WAV', 'call_end': {'call_id': 1, 'state': 'released'}, 'ptt_event': {'event': 'call.ptt', 'time': '2026-12-01T02:35:00Z', 'data': {'call_id': 1, 'granted': True, 'state': 'granted', 'party': 3204830}}}"

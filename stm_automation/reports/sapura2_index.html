@@ -1,0 +1,175 @@
+
+<html>
+<head>
+<title>STM Automation Report</title>
+<style>
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+.pass {
+    color: green;
+    font-weight: bold;
+}
+.fail {
+    color: red;
+    font-weight: bold;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+th {
+    background-color: #f2f2f2;
+}
+</style>
+</head>
+
+<body>
+
+<h1>STM Automation Report - sapura2</h1>
+<h2>Environment: sapura2</h2>
+
+<h2>Execution Summary</h2>
+
+<ul>
+<li>Total: 14</li>
+<li class="pass">PASS: 14</li>
+<li class="fail">FAIL: 0</li>
+</ul>
+
+<h2>Test Results</h2>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>timestamp</th>
+      <th>test_type</th>
+      <th>case_id</th>
+      <th>status</th>
+      <th>duration_s</th>
+      <th>response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-12-01 10:25:41</td>
+      <td>SDS</td>
+      <td>SDS001</td>
+      <td>PASS</td>
+      <td>0.02</td>
+      <td>{'ref': 1, 'status': 'accepted', 'code': 0}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:41</td>
+      <td>SDS</td>
+      <td>SDS002</td>
+      <td>PASS</td>
+      <td>0.02</td>
+      <td>{'ref': 2, 'status': 'accepted', 'code': 0}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:41</td>
+      <td>SDS</td>
+      <td>SDS003</td>
+      <td>PASS</td>
+      <td>0.02</td>
+      <td>{'ref': 3, 'status': 'accepted', 'code': 0}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:45</td>
+      <td>STATUS</td>
+      <td>SDS001</td>
+      <td>PASS</td>
+      <td>0.02</td>
+      <td>{'ref': 1, 'status': 'accepted', 'code': 0}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:45</td>
+      <td>STATUS</td>
+      <td>SDS002</td>
+      <td>PASS</td>
+      <td>0.02</td>
+      <td>{'ref': 2, 'status': 'accepted', 'code': 0}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:45</td>
+      <td>STATUS</td>
+      <td>SDS003</td>
+      <td>PASS</td>
+      <td>0.02</td>
+      <td>{'ref': 3, 'status': 'accepted', 'code': 0}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:49</td>
+      <td>LOCATION</td>
+      <td>LOC001</td>
+      <td>PASS</td>
+      <td>0.00</td>
+      <td>{'lat': 3.139003, 'lon': 101.686855, 'status': 'sent'}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:49</td>
+      <td>LOCATION</td>
+      <td>LOC002</td>
+      <td>PASS</td>
+      <td>0.00</td>
+      <td>{'lat': 3.139003, 'lon': 101.686855, 'ref': 1, 'status': 'sent', 'called': 3204216, 'party': 'mobile'}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:49</td>
+      <td>LOCATION</td>
+      <td>LOC003</td>
+      <td>PASS</td>
+      <td>0.00</td>
+      <td>{'lat': 3.139003, 'lon': 101.686855, 'ref': 2, 'status': 'sent', 'called': 3204914, 'party': 'group'}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:25:59</td>
+      <td>GROUP_CALL</td>
+      <td>CALL001</td>
+      <td>PASS</td>
+      <td>5.38</td>
+      <td>{'test_type': 'CALL', 'call_end': {'call_id': 1, 'state': 'released'}}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:26:11</td>
+      <td>GROUP_CALL</td>
+      <td>CALL002</td>
+      <td>PASS</td>
+      <td>7.60</td>
+      <td>{'test_type': 'CALL_PTT', 'call_end': {'call_id': 2, 'state': 'released'}, 'ptt_event': {'event': 'call.ptt', 'time': '2026-12-01T02:26:04Z', 'data': {'call_id': 2, 'granted': True, 'state': 'granted', 'party': 3204830}}}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:26:29</td>
+      <td>GROUP_CALL</td>
+      <td>CALL003</td>
+      <td>PASS</td>
+      <td>12.96</td>
+      <td>{'test_type': 'CALL_PTT_TONE', 'call_end': {'call_id': 3, 'state': 'released'}, 'ptt_event': {'event': 'call.ptt', 'time': '2026-12-01T02:26:17Z', 'data': {'call_id': 3, 'granted': True, 'state': 'granted', 'party': 3204830}}}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:26:48</td>
+      <td>GROUP_CALL</td>
+      <td>CALL004</td>
+      <td>PASS</td>
+      <td>13.67</td>
+      <td>{'test_type': 'CALL_PTT_WAV', 'call_end': {'call_id': 4, 'state': 'released'}, 'ptt_event': {'event': 'call.ptt', 'time': '2026-12-01T02:26:35Z', 'data': {'call_id': 4, 'granted': True, 'state': 'granted', 'party': 3204830}}}</td>
+    </tr>
+    <tr>
+      <td>2026-12-01 10:27:10</td>
+      <td>MOBILE_CALL</td>
+      <td>MOB001</td>
+      <td>PASS</td>
+      <td>16.72</td>
+      <td>Caller and Receiver completed successfully</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>

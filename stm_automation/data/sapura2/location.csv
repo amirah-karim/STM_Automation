@@ -1,0 +1,4 @@
+case_id,latitude,longitude,called,party,accuracy_m,altitude_m,speed_kmh,heading_deg
+LOC001,3.139003,101.686855,,,8,60,40,90
+LOC002,3.139003,101.686855,3204216,mobile,,,,
+LOC003,3.139003,101.686855,3204914,group,,,,
